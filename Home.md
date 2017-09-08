@@ -1,4 +1,4 @@
-### **Welcome to the winium wiki! Below code demonstrates how to use winium for windows app demo.**
+### **Welcome to the winium wiki! Below code demonstrates how to use winium for windows/desktop app automation using selenium.**
 
 package com.bitquality.core.automation;
         
